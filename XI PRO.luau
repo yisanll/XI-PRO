@@ -201,6 +201,7 @@ local RAW_BASE = "https://raw.githubusercontent.com/" .. REPO_OWNER .. "/" .. RE
 
 local SCRIPTS = {
     { name = "真实家庭防御", file = "真实家庭防御.luau" },
+    { name = "不要停止", file = "不要停止.luau" },
     { name = "躲避", file = "躲避.luau" },
     { name = "根深蒂固", file = "根深蒂固.luau" },
     { name = "生存于杀手", file = "生存于杀手.luau" },
